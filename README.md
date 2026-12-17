@@ -6,7 +6,7 @@ DX8 and DX9 works **with some significant bugs**. Report other bugs and issues i
 
 - **FIX** MBSS Grot missing shaders: Find the "490- MSBS Grot - Bert" mod in MO2, and reinstall it _with_ the DX9 patch option enabled.
 - **Crash** on equipping SVT-40
-- **Crash** on equipping Mosin from the starting loadout
+- **Crash** on equipping Mosin from the starting loadout. Potential fix mod (untested by me): [GAMMA 0.9.5 DX8/DX9 Fix Pack + Mosin Nagant Port](https://www.moddb.com/mods/stalker-anomaly/addons/gamma-095-dx8dx9-fix-pack-mosin-nagant-port)
 - Missing gun textures especially for newer/3DSS-modified guns
 - Missing gun icons especially for newly added guns
 
@@ -14,11 +14,11 @@ DX8 and DX9 works **with some significant bugs**. Report other bugs and issues i
 
 1. Download the attached file [from the Releases tab](https://github.com/veerserif/gamma-dx8-and-dx9/releases)
 2. **Close MO2!** This is very important otherwise you will have to redo these steps!
-3. Open the file, and find the folder `G.A.M.M.A. DX8 and DX9 - 0.9.5`
-4. Extract it to `your GAMMA folder/profiles` (it should create a new folder called `G.A.M.M.A. DX8 and DX9 - 0.9.5`)
-   > Make sure there is **no subfolder** in your `profiles` folder - the profile folder is called `GAMMA DX8 and DX9 - 0.9.5` and NOT anything else
+3. Open the file, and find the folder `G.A.M.M.A. DX8 and DX9 - 0.9.5.1`
+4. Extract it to `your GAMMA folder/profiles` (it should create a new folder called `G.A.M.M.A. DX8 and DX9 - 0.9.5.1`)
+   > Make sure there is **no subfolder** in your `profiles` folder - the profile folder is called `GAMMA DX8 and DX9 - 0.9.5.1` and NOT anything else
 5. Open MO2
-6. Select the "GAMMA DX8 and DX9 - 0.9.5" mod profile. You should have **568** mods enabled by default.
+6. Select the "GAMMA DX8 and DX9 - 0.9.5.1" mod profile. You should have **583** mods enabled by default.
 
 ### Installation video guide
 
