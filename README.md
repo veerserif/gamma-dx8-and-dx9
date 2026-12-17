@@ -1,3 +1,5 @@
+*This repo is largely retired from active updates.*
+
 DX8 and DX9 MO2 profile for GAMMA. If you know what you're doing, just grab `modorder.txt` directly.
 
 ## GAMMA 0.9.5 Known Issues
