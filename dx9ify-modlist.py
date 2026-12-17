@@ -1,7 +1,7 @@
 # If this file is in your GAMMA/profile folder, you fucked up. Go reread the instructions.
 
 # Takes the default GAMMA (DX11) modlist from Github source and edits it to be DX8/9 compatible.
-# Outputs as a text file named modlist.txt in a subfolder called G.A.M.M.A. DX8 and DX9 - 0.9.4
+# Outputs as a text file named modlist.txt in a subfolder called G.A.M.M.A. DX8 and DX9 - 0.9.5.1
 
 
 from datetime import date
@@ -37,7 +37,7 @@ disable_mods = [
     #Shaders
     "388- Aydins Grass Tweaks SSS Terrain LOD Compatibility - aytabag",
     "290- Atmospherics Shaders Weathers and Reshade Latest - Hippobot",
-    "190- Screen Space Shaders 23 - Ascii1457",
+    "190- Screen Space Shaders 24 - Ascii1457",
     "189- Beef's NVG - theRealBeef",
     "188- Enhanced Shaders - KennShade",
     "LVutner's Shader Corner Shadow Fix",
@@ -62,6 +62,6 @@ for i in range(len(modlist)):
 modlist[0] = "# GAMMA modlist for DX8 and DX9, last edited " + today + "\n"
 
 # Print to file
-with open("./G.A.M.M.A. DX8 and DX9 - 0.9.5/modlist.txt", "w") as output:
+with open("./G.A.M.M.A. DX8 and DX9 - 0.9.5.1/modlist.txt", "w") as output:
     for i in range(len(modlist)):
         output.write(modlist[i] + "\n")
